@@ -18,7 +18,6 @@
       * [Visualization](Processing-2D-data#step-5---visualization)
       * [Importing / Exporting the results](Processing-2D-data#step-6---importing--exporting-the-table-of-results)
     * [Processing 3D data with astigmatism](Processing-3D-data-with-astigmatism)
-      * [Processing 3D data (astigmatism method)](Processing_3D_data_with_astigmatism)
       * [Calibration of the system](Processing-3D-data-with-astigmatism#step-1---calibration-of-the-system)
       * [Processing the data](Processing-3D-data-with-astigmatism#step-2---processing-the-data)
       * [Visualization](Processing-3D-data-with-astigmatism#step-3---visualization)
