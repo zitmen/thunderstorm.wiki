@@ -1,4 +1,3 @@
-## Installation
 ThunderSTORM is written in Java and is distributed under the terms of the GNU GPLv3 license as a plugin for ImageJ. The official download site for the latest version of ImageJ is accessible at [http://rsbweb.nih.gov/ij/download.html](http://rsbweb.nih.gov/ij/download.html). Note that ImageJ requires the Java Runtime Environment (JRE) to be installed. If you do not have JRE installed, download a bundled version of ImageJ & JRE for your platform. We recommend using the 64-bit version of Java for a 64-bit operating system.
 
 To install the ThunderSTORM plugin for the first time, [download](Downloads) the latest version, rename the file to `Thunder_STORM.jar`, and copy it into the plugins subfolder of your ImageJ installation. The location on a Windows system is `C:\Program Files\ImageJ\plugins\Thunder_STORM.jar`, for example.
