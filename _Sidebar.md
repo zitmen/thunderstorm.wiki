@@ -4,7 +4,7 @@
   * [Installation](Installation)
     * [Compatibility notes](Installation#compatibility-notes)
     * [Input / Output](Installation#input--output)
-    * [Help with ImageJ](Installation#help-with-ImageJ)
+    * [Help with ImageJ](Installation#help-with-imagej)
     * [Help with ThunderSTORM](Installation#help-with-thunderstorm)
     * [Initial settings of ImageJ](Installation#initial-settings-of-imagej)
     * [Updating ThunderSTORM](Installation#updating-thunderstorm)
