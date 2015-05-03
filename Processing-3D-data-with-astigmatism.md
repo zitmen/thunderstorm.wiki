@@ -1,6 +1,10 @@
 This is an example of the workflow for processing 3D SMLM data in ThunderSTORM in which the axial molecular position is estimated from astigmatism introduced by a cylindrical lens. The procedure is basically the same as in the case of processing 2D data. The only difference is that calibration of the system needs to be performed prior to processing the data in order to estimate the axial positions. An example of (a fragment of) one of our 3D real datasets is provided [here](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/data/12%20+%20cyl%20lens.zip).
 
-<wiki:toc />
+  * [Processing 3D data with astigmatism](Processing-3D-data-with-astigmatism)
+    * [Calibration of the system](Processing-3D-data-with-astigmatism#step-1---calibration-of-the-system)
+    * [Processing the data](Processing-3D-data-with-astigmatism#step-2---processing-the-data)
+    * [Visualization](Processing-3D-data-with-astigmatism#step-3---visualization)
+    * [Visualizing a rotating 3D projection](Processing-3D-data-with-astigmatism#step-4---visualizing-a-rotating-3d-projection-optional)
 
 
 ## Step 1 - Calibration of the system
