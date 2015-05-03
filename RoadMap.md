@@ -1,6 +1,4 @@
-#summary Project roadmap.
-
-== Future work ==
+## Future work
 Some of the features we plan to add in the next versions are:
   * Bi-plane approach for 3D imaging
   * Enhanced load balancing for improved performance of parallel processing
