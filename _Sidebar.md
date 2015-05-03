@@ -9,7 +9,7 @@
     * [Initial settings of ImageJ](Installation#initial-settings-of-imagej)
     * [Updating ThunderSTORM](Installation#updating-thunderstorm)
     * [Report a bug](Installation#report-a-bug)
-  * Tutorials
+  * [Tutorials](Tutorials)
     * [Processing 2D data](Processing_2D_data)
       * [Loading the data](Processing_2D_data#Step_1_-_Loading_the_data)
       * [Camera settings](Processing_2D_data#Step_2_-_Camera_settings)
