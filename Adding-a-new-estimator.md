@@ -19,7 +19,7 @@ We will create subclass of `PSFModel`. `PSFModel` has many methods that can be o
 
 The `getValue` method should return the `PSFModel` value at coordinates (`x`,`y`) with fitted parameters `params`. So we provide the formula for our paraboloid model:
 
-![Paraboloid model](http://chart.apis.google.com/chart?cht=tx&chco=000000&chl=PSF(x,y)=b-\frac{(x-x_0)^2+(y-y_0)^2}{a^2}&nonsense=endswith.png)
+![Paraboloid model](http://chart.apis.google.com/chart?cht=tx&chco=000000&chl=%5Cmathrm%7BPSF%7D(x%2Cy)%3Db-%5Cfrac%7B(x-x_0)%5E2%2B(y-y_0)%5E2%7D%7Ba%5E2%7D&nonsense=endswith.png)
 
 
 The `newInstanceFromParams` method creates a new `Molecule` object from the fitted parameters. `Molecule` object wraps the fitted values with units and a string label for each value.
