@@ -16,7 +16,7 @@ In order to run ThunderSTORM directly from Netbeans, right-click on the Thunder_
 
 
 ## ImageJ Macro Language
-Most of the actions done in ThunderSTORM can be automated using the ImageJ macro language or other scripting languages supported by ImageJ. You can find the correct commands by recording a macro in ImageJ. Click on Plugins -> Macros -> Record... and then all actions done in ThunderSTORM will record a macro command in the recorder window.
+Most of the actions done in ThunderSTORM can be automated using the ImageJ macro language or other scripting languages supported by ImageJ. You can find the correct commands by recording a macro in ImageJ. Click on `Plugins → Macros → Record...` and then all actions done in ThunderSTORM will record a macro command in the recorder window.
 
 You can find an example of batch processing with ThunderSTORM [in the tutorials section](Batch-processing).
 
