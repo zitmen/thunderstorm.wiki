@@ -3,7 +3,7 @@
   * [Table with localization results](#table-with-localization-results)
   * [Post-processing](#post-processing)
   * [Visualization](#visualization)
-  * [Import/Export](#import-export)
+  * [Import/Export](#importexport)
   * [Update](#update)
   * [Report a bug](#report-a-bug)
 
