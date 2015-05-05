@@ -1,10 +1,9 @@
-  * [Specifying a threshold for approximate detection of molecules](Specifying-a-threshold-for-approximate-detection-of-molecules)
-    * [Examples](#examples)
-	* [Types of variables](#types-of-variables)
-	* [Main syntax rules](#main-syntax-rules)
-	* [Built-in operators](#built-in-operators)
-	* [Built-in functions](#built-in-functions)
-	* [Variables provided by different feature enhancement filters](#variables-provided-by-different-feature-enhancement-filters)
+  * [Examples](#examples)
+  * [Types of variables](#types-of-variables)
+  * [Main syntax rules](#main-syntax-rules)
+  * [Built-in operators](#built-in-operators)
+  * [Built-in functions](#built-in-functions)
+  * [Variables provided by different feature enhancement filters](#variables-provided-by-different-feature-enhancement-filters)
 
 ThunderSTORM uses a single-valued intensity threshold which is updated for every raw input image and applied to the filtered image. The threshold value can be specified by users as an expression combining mathematical functions and operators with variables based on the current raw or filtered image. This is a powerful option, because users can specify the threshold value systematically for unknown input images, where the global intensity may slowly fluctuate over time.
 
