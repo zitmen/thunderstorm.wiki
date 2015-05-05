@@ -1,5 +1,4 @@
 ## Links
-  * [Documentation wiki](https://github.com/zitmen/thunderstorm/wiki)
   * [Discussion group](http://groups.google.com/group/thunderstorm-users)
   * [Issues](https://github.com/zitmen/thunderstorm/issues)
 
