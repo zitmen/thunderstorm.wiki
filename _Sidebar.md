@@ -1,4 +1,4 @@
-  * [Discussion](http://groups.google.com/group/thunderstorm-users)
+  * [Discussion group](http://groups.google.com/group/thunderstorm-users)
 
 ***
 
