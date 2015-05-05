@@ -1,4 +1,11 @@
-<wiki:toc />
+  * [Approximate localization of molecules](#approximate-localization-of-molecules)
+  * [Data analysis](#data-analysis)
+  * [Table with localization results](#table-with-localization-results)
+  * [Post-processing](#post-processing)
+  * [Visualization](#visualization)
+  * [Import/Export](#import-export)
+  * [Update](#update)
+  * [Report a bug](#report-a-bug)
 
 ## Approximate localization of molecules
   * _What is_ "`Peak intensity threshold`" _and what are the units?_<br>This can be a number or a mathematical expression, see the [threshold documentation](Specifying-a-threshold-for-approximate-detection-of-molecules). The units are A/D counts but note that the **threshold is applied to the filtered image!** Use the preview button in `Run Analysis → Preview` to see the filtered image and its values.
