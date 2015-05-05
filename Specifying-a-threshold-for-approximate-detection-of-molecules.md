@@ -1,35 +1,37 @@
-#summary Specifying a threshold for approximate detection of molecules.
-
-= Specifying a threshold for approximate detection of molecules =
-
-<wiki:toc />
+  * [Specifying a threshold for approximate detection of molecules](Specifying-a-threshold-for-approximate-detection-of-molecules)
+    * [Examples](#examples)
+	* [Types of variables](#types-of-variables)
+	* [Main syntax rules](#main-syntax-rules)
+	* [Built-in operators](#built-in-operators)
+	* [Built-in functions](#built-in-functions)
+	* [Variables provided by different feature enhancement filters](#variables-provided-by-different-feature-enhancement-filters)
 
 ThunderSTORM uses a single-valued intensity threshold which is updated for every raw input image and applied to the filtered image. The threshold value can be specified by users as an expression combining mathematical functions and operators with variables based on the current raw or filtered image. This is a powerful option, because users can specify the threshold value systematically for unknown input images, where the global intensity may slowly fluctuate over time.
 
 Use the Preview button in the Run analysis window to see which molecules are detected with the current settings. This can be useful for fine-tuning the threshold value given by the formula.
 
-[https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-thresholding.png]
+![Thresholding](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-thresholding.png)
 
 The formula interpreter provides several built-in statistical functions and some predefined variables. A brief description of the syntax and semantic rules follows:
 
 
-== Examples ==
+## Examples
   * `150`
   * `3*std(Wave.F1)`
   * `0.2+min(F)`
 
 
-== Types of variables ==
+## Types of variables
   * Scalar → a number
   * Matrix → an image
 
 
-== Main syntax rules ==
+## Main syntax rules
   * all names are case insensitive
   * use a period (`.`) as a decimal point delimiter
 
 
-== Built-in operators ==
+## Built-in operators
   * `a + b` → addition
   * `a – b` → subtraction
   * `a * b` → multiplication 
@@ -43,7 +45,7 @@ Semantics (all matrix operations are performed element-wise; matrices must have 
   * `matrix + scalar = matrix` (scalar is added to each element of the matrix)
 
 
-== Built-in functions ==
+## Built-in functions
   * `var(x)` → variance of `x`
   * `std(x)` → standard deviation of `x`
   * `mean(x)` → mean value of `x`
@@ -54,7 +56,7 @@ Semantics (all matrix operations are performed element-wise; matrices must have 
   * `abs(x)` → absolute value of `x`
 
 
-== Variables provided by different feature enhancement filters ==
+## Variables provided by different feature enhancement filters
 All the filters provide these variables:
   * `I` → input image without any changes
   * `F` → final filtered image

@@ -1,31 +1,30 @@
-#summary Simulation engine and it's automation using ImageJ's Macro language.
-
-= Simulation engine =
-
 This page provides information on:
-<wiki:toc />
+  * [Simulation engine](Simulation-engine)
+    * [Generator of simulated data](#generator-of-simulated-data)
+	* [Performance evaluation](#performance-evaluation)
+	* [Monte-Carlo simulations - an example using the ImageJ Macro Language](#monte-carlo-simulations---an-example-using-the-imagej-macro-language)
 
-== Generator of simulated data ==
+## Generator of simulated data
 ThunderSTORM is capable of generating a realistic sequence of SMLM-like images in which the ground-truth positions of the molecules are known. Users can specify the sequence stack size, PSF function used to create the imaged molecules (including 3D models), and ranges for the intensity and FWHM of the imaged molecules. The spatial density of the molecules and the mean photon background intensity can be varied according to user-supplied grayscale images (masks).
 
 `Plugins → ThunderSTORM → Performance testing → Generator of simulated data`
-[https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-data_generator.png]
+![Data generator](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-data_generator.png)
 
 
-== Performance evaluation ==
+## Performance evaluation
 If ground truth molecular positions are available, ThunderSTORM can evaluate the performance of the processing methods. Ground truth data can be created by the generator of simulated data described above, or imported from a file by selecting `Plugins → ThunderSTORM → Import/Export → Import ground-truth`. To start evaluation, select `Plugins → ThunderSTORM → Performance testing → Performance evaluation`, enter the tolerance radius for accepting true-positive detections, and click OK. The results indicate true-positive detections (green), false positive detections (red), false negatives (orange), and related statistical measures (e.g., recall, precision, F1 score).
 
-[https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-performance_evaluation.png]
+![Performance evaluation](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/screenshot-performance_evaluation.png)
 
 
-== Monte-Carlo simulations - an example using the ImageJ Macro Language ==
+## Monte-Carlo simulations - an example using the ImageJ Macro Language
 Any procedure in ThunderSTORM can be automated using the ImageJ Macro Language. Here we show an example of a Monte-Carlo simulation which searches for an optimal threshold value for different configurations of various localization algorithms. This example can be easily extended to any other combination of functions, such as automated sequential processing of several different datasets.
 
-To get more information about the ImageJ Macro Language, see the [http://rsb.info.nih.gov/ij/developer/macro/macros.html official documentation].
+To get more information about the ImageJ Macro Language, see the [official documentation](http://rsb.info.nih.gov/ij/developer/macro/macros.html).
 
 Note that results of the simulation can be further improved by using a more complex threshold for approximate molecular localizations, or by more complex post-processing rules.
 
-{{{
+```javascript
 requires("1.46c");	// because of `Array.concat` and `Array.slice` functions
 
 run("Generator of simulated data", "psf=[Integrated Gaussian] maskpath= height=256 "+
@@ -71,5 +70,5 @@ for(f = 0; f < fmax; f += 1) {
     Plot.addText(labelText[f], labelX[f], 0.1);
 }
 Plot.show();
-}}}
-[https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/simulation_result.png]
+```
+![Simulation results](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/wiki/simulation_result.png)
