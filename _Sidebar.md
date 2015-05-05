@@ -1,3 +1,4 @@
+  * [Cover page](http://zitmen.github.io/thunderstorm)
   * [Discussion group](http://groups.google.com/group/thunderstorm-users)
 
 ***
