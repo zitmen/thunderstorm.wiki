@@ -1,9 +1,8 @@
 Here we provide few examples of how ImageJ can be used for analyzing super-resolution images.
 
-  * [Analyzing super-resolution images with ImageJ](Analyzing-superresolution-images-with-ImageJ)
-    * [Drawing a scale bar](#drawing-a-scale-bar)
-	* [Measuring size of objects](#measuring-size-of-objects)
-	* [Measuring an intensity profile](#measuring-an-intensity-profile)
+  * [Drawing a scale bar](#drawing-a-scale-bar)
+  * [Measuring size of objects](#measuring-size-of-objects)
+  * [Measuring an intensity profile](#measuring-an-intensity-profile)
 
 
 ## Drawing a scale bar
