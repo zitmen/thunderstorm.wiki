@@ -1,3 +1,7 @@
+  * [Discussion](http://groups.google.com/group/thunderstorm-users)
+
+***
+
   * [Home](Home)
   * [About](About)
   * [Downloads](Downloads)
