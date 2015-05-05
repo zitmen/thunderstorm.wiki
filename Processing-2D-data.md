@@ -4,13 +4,12 @@ An example of (a fragment of) one of our real datasets is provided [here](https:
 
 Note that processing data with more channels should be done separately for each channel.
 
-  * [Processing 2D data](Processing-2D-data)
-    * [Loading the data](Processing-2D-data#step-1---loading-the-data)
-    * [Camera settings](Processing-2D-data#step-2---camera-settings)
-    * [Processing the data](Processing-2D-data#step-3---processing-the-data)
-    * [Post-processing the data](Processing-2D-data#step-4---post-processing-the-data)
-    * [Visualization](Processing-2D-data#step-5---visualization)
-    * [Importing / Exporting the results](Processing-2D-data#step-6---importing--exporting-the-table-of-results)
+  * [Loading the data](#step-1---loading-the-data)
+  * [Camera settings](#step-2---camera-settings)
+  * [Processing the data](#step-3---processing-the-data)
+  * [Post-processing the data](#step-4---post-processing-the-data)
+  * [Visualization](#step-5---visualization)
+  * [Importing / Exporting the results](#step-6---importing--exporting-the-table-of-results)
 
 
 ## Step 1 - Loading the data
