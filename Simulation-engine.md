@@ -1,8 +1,7 @@
 This page provides information on:
-  * [Simulation engine](Simulation-engine)
-    * [Generator of simulated data](#generator-of-simulated-data)
-	* [Performance evaluation](#performance-evaluation)
-	* [Monte-Carlo simulations - an example using the ImageJ Macro Language](#monte-carlo-simulations---an-example-using-the-imagej-macro-language)
+  * [Generator of simulated data](#generator-of-simulated-data)
+  * [Performance evaluation](#performance-evaluation)
+  * [Monte-Carlo simulations - an example using the ImageJ Macro Language](#monte-carlo-simulations---an-example-using-the-imagej-macro-language)
 
 ## Generator of simulated data
 ThunderSTORM is capable of generating a realistic sequence of SMLM-like images in which the ground-truth positions of the molecules are known. Users can specify the sequence stack size, PSF function used to create the imaged molecules (including 3D models), and ranges for the intensity and FWHM of the imaged molecules. The spatial density of the molecules and the mean photon background intensity can be varied according to user-supplied grayscale images (masks).
