@@ -4,9 +4,9 @@
     * [Highly flexible data analysis](#highly-flexible-data-analysis)
 	* [Highly flexible post-processing with a live preview](#highly-flexible-post-processing-with-a-live-preview)
 	* [Visualization of super-resolution images](#visualization-of-super-resolution-images)
-	* [Import/export of molecular localizations](#import-export-of-molecular-localizations)
+	* [Import/export of molecular localizations](#importexport-of-molecular-localizations)
 	* [Sophisticated simulation engine](#sophisticated-simulation-engine)
-	* [Extensive documentation](extensive-documentation)
+	* [Extensive documentation](#extensive-documentation)
   * [References](#references)
 
 
