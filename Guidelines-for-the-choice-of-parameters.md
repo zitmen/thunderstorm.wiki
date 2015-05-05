@@ -20,7 +20,7 @@ As ThunderSTORM uses real units (photons, nanometers), accurate camera parameter
 ## Post-processing
 The order of post-processing steps is user-specified. However, we recommend the following order: Remove duplicates (if MFA was enabled), filtering (to remove outliers), Z-stage offset (if applicable), drift correction, and finally merging.
 
-**Filtering:** Outliers can be removed by using a histogram feature, where a region of interest can be selected and applied to the [PostProcessing#Filter filter rules]. Users may need to use a manual range and binning, if outliers are too far from the rest of the data (e.g., one very large value which distorts the automatic histogram function). Check histograms especially for fields: `sigma`, `intensity`, `offset`, and `uncertainty`. More complex filtering rules for minimizing detection errors can be found in [ [4]](#references).
+**Filtering:** Outliers can be removed by using a histogram feature, where a region of interest can be selected and applied to the [filter rules](Post-processing#filter). Users may need to use a manual range and binning, if outliers are too far from the rest of the data (e.g., one very large value which distorts the automatic histogram function). Check histograms especially for fields: `sigma`, `intensity`, `offset`, and `uncertainty`. More complex filtering rules for minimizing detection errors can be found in [ [4]](#references).
 
 _Examples of filter expressions_
   * `frame<1000 | frame>2000`
