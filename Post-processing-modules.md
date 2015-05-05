@@ -1,15 +1,14 @@
 ThunderSTORM provides a set of post-processing methods to correct and optimize the results of the analysis. This step is optional but highly recommended. The order of processing steps is user-specified. with a possibility to undo the last change or to restore the original values. All of the post-processing methods are described in detail in the [Supplementary Note "Methodology and Algorithms"](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/paper/SupplementaryNote.pdf). Guidelines for the choice of parameters are described [here](Guidelines).
 
 List of the built-in post-processing modules:
-  * [Post-processing modules](Post-processing-modules)
-    * [Filter](Post-processing-modules#filter)
-    * [Local density filtering](Post-processing-modules#local-density-filtering)
-    * [Remove duplicates](Post-processing-modules#remove-duplicates)
-    * [Merging](Post-processing-modules#merging)
-    * [Drift correction](Post-processing-modules#drift-correction)
-    * [Z-stage offset](Post-processing-modules#z-stage-offset)
-    * [Coordinate based co-localization](Post-processing-modules#coordinate-based-co-localization)
-    * [Visualizing and exporting molecular localizations from a region of interest](Post-processing-modules#visualizing-and-exporting-molecular-localizations-from-a-region-of-interest)
+  * [Filter](#filter)
+  * [Local density filtering](#local-density-filtering)
+  * [Remove duplicates](#remove-duplicates)
+  * [Merging](#merging)
+  * [Drift correction](#drift-correction)
+  * [Z-stage offset](#z-stage-offset)
+  * [Coordinate based co-localization](#coordinate-based-co-localization)
+  * [Visualizing and exporting molecular localizations from a region of interest](#visualizing-and-exporting-molecular-localizations-from-a-region-of-interest)
 
 
 ## Filter
