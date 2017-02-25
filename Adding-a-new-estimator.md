@@ -113,4 +113,4 @@ The java [ServiceLoader API](http://docs.oracle.com/javase/tutorial/ext/basics/s
 Now just compile and package all the created files in a jar and put it in the directory where ImageJ looks for plugins. On next run, the new estimator should appear as an option for the "Run analysis" command.
 
 ## Download files
-You can download source code and the created jar for this example at our [Google drive](https://googledrive.com/host/0BzOGc-xMFyDYR1JaelZYQmJsaUE/extras/extend/).
+You can download source code and the created jar for this example at our [Google drive](https://drive.google.com/drive/folders/0BzOGc-xMFyDYdHlQZjA3Y0ZCOFU).
